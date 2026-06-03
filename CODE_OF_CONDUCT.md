@@ -1,8 +1,8 @@
-# Code of conduct
+# 行動規範
 
-This repository is governed by Mozilla's code of conduct and etiquette guidelines.
-For more details, read [Mozilla's Community Participation Guidelines](https://www.mozilla.org/about/governance/policies/participation/).
+このリポジトリはMozillaの行動規範およびエチケットガイドラインに従っています。
+詳細については[Mozillaのコミュニティ参加ガイドライン](https://www.mozilla.org/about/governance/policies/participation/)をご覧ください。
 
-## Reporting violations
+## 違反の報告
 
-For more information on how to report violations of the Community Participation Guidelines, read the [How to report](https://www.mozilla.org/about/governance/policies/participation/reporting/) page.
+コミュニティ参加ガイドラインへの違反の報告方法については、[報告方法](https://www.mozilla.org/about/governance/policies/participation/reporting/)のページをご覧ください。

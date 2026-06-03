@@ -1,29 +1,29 @@
 # express-locallibrary-tutorial
 
-Tutorial "Local Library" website written in in Node/Express.
+Node/Expressで書かれたチュートリアル「ローカルライブラリ」Webサイト。
 
 ---
 
-This web application creates an online catalog for a small local library, where users can browse available books and manage their accounts.
+このWebアプリケーションは、小さな地域図書館のオンラインカタログを作成し、利用者が利用可能な本を閲覧したり、アカウントを管理したりできるようにします。
 
 ![A UML diagram showing the relation of database entities in this example repository](https://raw.githubusercontent.com/mdn/express-locallibrary-tutorial/main/public/images/Library%20Website%20-%20Mongoose_Express.png)
 
-For more information see the associated [MDN tutorial home page](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Tutorial_local_library_website).
+詳細は関連する[MDNチュートリアルのホームページ](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Tutorial_local_library_website)をご覧ください。
 
-> **Note** The [auth branch](/../../tree/auth) in this repository implements an _unsupported_ and _undocumented_ version of the library with User Authentication and Authorization. This may be a useful starting point for some users.
+> **注意** このリポジトリの[authブランチ](/../../tree/auth)は、ユーザー認証と認可を備えたサポート対象外かつドキュメント化されていないライブラリのバージョンを実装しています。これは一部のユーザーにとって有用な出発点になるかもしれません。
 
-## Quick Start
+## クイックスタート
 
-To get this project up and running locally on your computer:
+このプロジェクトをローカルで起動するには、次の手順を実行してください。
 
-1. Set up a [Node.js](https://wiki.developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/development_environment) development environment.
-2. Once you have node setup install the project in the root of your clone of this repo:
+1. [Node.js](https://wiki.developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/development_environment) の開発環境をセットアップします。
+2. Nodeがセットアップできたら、このリポジトリをクローンしたルートでプロジェクトをインストールします。
 
    ```bash
    npm install
    ```
 
-3. Run the tutorial server, using the appropriate command line shell for your environment:
+3. 環境に応じたコマンドラインシェルでチュートリアルサーバーを起動します。
 
    ```bash
    # Linux terminal
@@ -33,19 +33,19 @@ To get this project up and running locally on your computer:
    $ENV:DEBUG = "express-locallibrary-tutorial:*"; npm start
    ```
 
-4. Open a browser to <http://localhost:3000/> to open the library site.
+4. ブラウザで <http://localhost:3000/> を開き、ライブラリサイトにアクセスします。
 
 > [!NOTE]
-> The library uses a default MongoDB database hosted on [MongoDB Atlas](https://www.mongodb.com/cloud/atlas).
-> You should use a different database for your own code experiments.
+> このライブラリは、[MongoDB Atlas](https://www.mongodb.com/cloud/atlas) 上のデフォルトMongoDBデータベースを使用します。
+> 自分でコードを試す場合は、別のデータベースを使用してください。
 
-## Contributing
+## 貢献について
 
-The project is the result of carefully running through all the steps in the [tutorial on MDN](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Tutorial_local_library_website).
-Any changes to either MDN or this project must be synchronized.
-Generally it is better to implement changes here before submitting them to MDN.
+このプロジェクトは、[MDNのチュートリアル](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Tutorial_local_library_website)のすべての手順を丁寧に実行した結果です。
+MDNまたはこのプロジェクトへの変更は同期される必要があります。
+一般的に、MDNに送信する前にここで変更を実装する方がよいでしょう。
 
-Before submitting a PR, make sure that the tests pass:
+PRを送信する前に、テストが通ることを確認してください。
 
 ```bash
 npm test

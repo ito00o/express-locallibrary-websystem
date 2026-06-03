@@ -1,4 +1,4 @@
-# Contribution guide
+# 貢献ガイド
 
 ![github-profile](https://user-images.githubusercontent.com/10350960/166113119-629295f6-c282-42c9-9379-af2de5ad4338.png)
 
@@ -11,86 +11,86 @@
   - [Prerequisites](#prerequisites)
 - [Signing commits](#signing-commits)
 
-Welcome 👋 Thank you for your interest in contributing to MDN Web Docs. We are happy to have you join us! 💖
+ようこそ 👋 MDN Web Docsへの貢献にご関心をお寄せいただきありがとうございます。参加を歓迎します！ 💖
 
-As you get started, you are in the best position to give us feedback on project areas we might have forgotten about or assumed to work well.
-These include, but are not limited to:
+始めるにあたって、私たちが見落としたり、うまく機能していると想定したりしているプロジェクト領域についてフィードバックをいただける最適な立場にあります。
+以下を含みますが、これらに限定されません。
 
-- Problems found while setting up a new developer environment
-- Gaps in our documentation
-- Bugs in our automation scripts
+- 新しい開発環境のセットアップ中に見つかった問題
+- ドキュメントの不足
+- 自動化スクリプトのバグ
 
-If anything doesn't make sense or work as expected, please open an issue and let us know!
+何か意味がわからない、または期待どおりに動作しない場合は、Issueを作成してお知らせください。
 
-## Ways to contribute
+## 貢献の方法
 
-We welcome many different types of contributions including:
+次のようなさまざまな貢献を歓迎します。
 
-- New features and content suggestions.
-- Identifying and filing issues.
-- Providing feedback on existing issues.
-- Engaging with the community and answering questions.
-- Contributing documentation or code.
-- Promoting the project in personal circles and social media.
+- 新機能やコンテンツ提案。
+- 問題の発見と報告。
+- 既存のIssueへのフィードバック。
+- コミュニティへの参加と質問への回答。
+- ドキュメントやコードへの貢献。
+- 個人のネットワークやソーシャルメディアでのプロジェクトの紹介。
 
-## Finding an issue
+## Issueを見つける
 
-We have issues labeled `good first issue` for new contributors and `help wanted` suitable for any contributor.
-Good first issues have extra information to help you make your first contribution a success.
-Help wanted issues are ideal when you feel a bit more comfortable with the project details.
+新しい貢献者向けに`good first issue`ラベルを付けたIssue、どの貢献者にも適した`help wanted`ラベルのIssueがあります。
+Good first issueには、最初の貢献を成功させるための追加情報が含まれています。
+Help wantedラベルのIssueは、プロジェクトの詳細に少し慣れてきたときに最適です。
 
-Sometimes there won't be any issues with these labels, but there is likely still something for you to work on.
-If you want to contribute but don't know where to start or can't find a suitable issue, speak to us on [Matrix](https://matrix.to/#/#mdn:mozilla.org), and we will be happy to help.
+これらのラベルが付いたIssueがない場合もありますが、それでも取り組める何かがある可能性があります。
+どこから始めればよいかわからない、または適切なIssueが見つからない場合は、[Matrix](https://matrix.to/#/#mdn:mozilla.org)でお問い合わせください。喜んでお手伝いします。
 
-Once you find an issue you'd like to work on, please post a comment saying you want to work on it.
-Something like "I want to work on this" is fine.
-Also, mention the community team using the `@mdn/community` handle to ensure someone will get back to you.
+取り組みたいIssueが見つかったら、「これに取り組みたいです」とコメントしてください。
+「これに取り組みたいです」のようなコメントで問題ありません。
+また、`@mdn/community`ハンドルを使ってコミュニティチームに言及すると、誰かが返信します。
 
-## Asking for help
+## ヘルプを求める
 
-The best way to reach us with a question when contributing is to use the following channels in the following order of precedence:
+貢献中に質問がある場合、優先順位の高い順に次のチャネルを使うのが最適です。
 
-- [Start a discussion](https://github.com/orgs/mdn/discussions)
-- Ask your question or highlight your discussion on [Matrix](https://matrix.to/#/#mdn:mozilla.org).
-- File an issue and tag the community team using the `@mdn/community` handle.
+- [ディスカッションを開始](https://github.com/orgs/mdn/discussions)
+- [Matrix](https://matrix.to/#/#mdn:mozilla.org)で質問したり、ディスカッションを宣伝したりしてください。
+- Issueを作成し、`@mdn/community`ハンドルでコミュニティチームにタグ付けしてください。
 
-## Pull request process
+## プルリクエストの手順
 
-The MDN Web Docs project has a well-defined pull request process which is documented in the [Pull request guidelines](https://developer.mozilla.org/en-US/docs/MDN/Community/Pull_requests).
-Make sure you read and understand this process before you start working on a pull request.
+MDN Web Docsプロジェクトは、[プルリクエストガイドライン](https://developer.mozilla.org/en-US/docs/MDN/Community/Pull_requests)に文書化された明確なプルリクエスト手順を持っています。
+プルリクエストに取り組む前に、この手順を読んで理解していることを確認してください。
 
-## Setting up the development environment
+## 開発環境のセットアップ
 
-This project requires [Node.js](https://nodejs.org/en/) to be installed on your local machine.
-Additionally, you should have git and GitHub access.
+このプロジェクトをローカルマシンで実行するには、[Node.js](https://nodejs.org/en/)がインストールされている必要があります。
+さらに、gitとGitHubへのアクセスが必要です。
 
-### Forking and cloning the project
+### プロジェクトのフォークとクローン
 
-The first step in setting up your development environment is to [fork the repository](https://docs.github.com/en/get-started/quickstart/fork-a-repo) and [clone](https://docs.github.com/en/get-started/quickstart/fork-a-repo#cloning-your-forked-repository) the repository to your local machine.
+開発環境をセットアップする最初の手順は、リポジトリを[フォーク](https://docs.github.com/en/get-started/quickstart/fork-a-repo)し、ローカルマシンに[クローン](https://docs.github.com/en/get-started/quickstart/fork-a-repo#cloning-your-forked-repository)することです。
 
-### Prerequisites
+### 前提条件
 
-To get started, make sure you have the following:
+開始するには、次のものが必要です。
 
-- [NVM](https://github.com/nvm-sh/nvm) or [NVM for Windows](https://github.com/coreybutler/nvm-windows)
-- [Nodejs](https://nodejs.org/en/) (Latest stable release or up to two versions back)
+- [NVM](https://github.com/nvm-sh/nvm) または [Windows向けNVM](https://github.com/coreybutler/nvm-windows)
+- [Node.js](https://nodejs.org/en/)（最新の安定版または2つ前までのバージョン）
 
-### Building the project
+### プロジェクトのビルド
 
-Once you have the above installed and have the repository cloned, it is time to install the project dependencies.
+上記をインストールし、リポジトリをクローンしたら、プロジェクトの依存関係をインストールします。
 
 ```bash
 npm i
 ```
 
-With the dependencies installed you can start the project with the following command:
+依存関係のインストール後、次のコマンドでプロジェクトを起動できます。
 
 ```bash
 npm run devstart
 ```
 
-## Signing commits
+## コミットの署名
 
-We require all commits to be signed to verify the author's identity.
-GitHub has a detailed guide on [setting up signed commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits).
-If you get stuck, please [ask for help](#asking-for-help).
+すべてのコミットに署名して、作者の本人確認を行う必要があります。
+GitHubには[署名付きコミットの設定](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits)に関する詳細なガイドがあります。
+行き詰まった場合は、[ヘルプを求める](#asking-for-help)を参照してください。

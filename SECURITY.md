@@ -1,25 +1,25 @@
-# Security Policy
+# セキュリティポリシー
 
-## Overview
+## 概要
 
-This policy applies to MDN's website (`developer.mozilla.org`), backend services, and GitHub repositories in the [`mdn`](https://github.com/mdn) organization. Issues affecting other Mozilla products or services should be reported through the [Mozilla Security Bug Bounty Program](https://www.mozilla.org/en-US/security/bug-bounty/).
+このポリシーはMDNのウェブサイト(`developer.mozilla.org`)、バックエンドサービス、および[`mdn`](https://github.com/mdn)組織内のGitHubリポジトリに適用されます。他のMozilla製品やサービスに影響する問題は、[Mozillaセキュリティバグバウンティプログラム](https://www.mozilla.org/en-US/security/bug-bounty/)を通じて報告してください。
 
-For non-security issues, please file a [content bug](https://github.com/mdn/content/issues/new/choose), a [website bug](https://github.com/mdn/fred/issues/new/choose) or a [content/feature suggestion](https://github.com/mdn/mdn/issues/new/choose).
+セキュリティ以外の問題については、[コンテンツバグ](https://github.com/mdn/content/issues/new/choose)、[ウェブサイトバグ](https://github.com/mdn/fred/issues/new/choose)、または[コンテンツ/機能提案](https://github.com/mdn/mdn/issues/new/choose)を提出してください。
 
-## Reporting a Vulnerability
+## 脆弱性の報告
 
-If you discover a potential security issue, please report it privately via <https://hackerone.com/mozilla>.
+潜在的なセキュリティ問題を発見した場合は、<https://hackerone.com/mozilla> を通じて非公開で報告してください。
 
-If you prefer not to use HackerOne, you can report it via <https://bugzilla.mozilla.org/form.web.bounty>.
+HackerOneを使用したくない場合は、<https://bugzilla.mozilla.org/form.web.bounty> で報告できます。
 
-## Bounty Program
+## バウンティプログラム
 
-Vulnerabilities in MDN may qualify for Mozilla's Bug Bounty Program. Eligibility and reward amounts are described on <https://hackerone.com/mozilla>.
+MDNの脆弱性はMozillaのバグバウンティプログラムの対象となる場合があります。適格条件と報酬額は<https://hackerone.com/mozilla>に記載されています。
 
-Please use the above channels even if you are not interested in a bounty reward.
+バウンティ報酬に興味がなくても、上記のチャネルを使用してください。
 
-## Responsible Disclosure
+## 責任ある公開
 
-Please do not publicly disclose details until Mozilla's security team and the MDN engineering team have verified and fixed the issue.
+MozillaのセキュリティチームおよびMDNエンジニアリングチームが問題を確認して修正するまで、詳細を公開しないでください。
 
-We appreciate your efforts to keep MDN and its users safe.
+MDNとそのユーザーの安全を守るためのご協力に感謝します。

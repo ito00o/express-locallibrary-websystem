@@ -1,9 +1,9 @@
-# Reviewing guide
+# レビューガイド
 
-All reviewers must abide by the [code of conduct](CODE_OF_CONDUCT.md); they are also protected by the code of conduct.
-A reviewer should not tolerate poor behavior and is encouraged to [report any behavior](CODE_OF_CONDUCT.md#Reporting_violations) that violates the code of conduct.
+すべてのレビュアーは[行動規範](CODE_OF_CONDUCT.md)を遵守する必要があり、行動規範によって保護されます。
+レビュアーは悪質な行為を容認せず、行動規範に違反する行為を[報告する](CODE_OF_CONDUCT.md#Reporting_violations)よう推奨されます。
 
-## Review process
+## レビュープロセス
 
-The MDN Web Docs team has a well-defined review process that must be followed by reviewers in all repositories under the GitHub MDN organization.
-This process is described in detail on the [Pull request guidelines](https://developer.mozilla.org/en-US/docs/MDN/Community/Pull_requests) page.
+MDN Web Docsチームには、GitHub MDN組織のすべてのリポジトリでレビュアーが従うべき明確なレビュー手順があります。
+このプロセスは[プルリクエストガイドライン](https://developer.mozilla.org/en-US/docs/MDN/Community/Pull_requests)のページに詳しく説明されています。
